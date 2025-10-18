@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Clinic Dental</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header e Navegação -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <a href="index.html"><h2>Clinic Dental</h2></a>
+                </div>
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="servicos.html" class="nav-link">Serviços</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="historia.html" class="nav-link">História</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="portfolio.html" class="nav-link active">Portfolio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="contato.html" class="nav-link">Contato</a>
+                    </li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="page-hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Nosso Portfolio</h1>
+                <p class="hero-subtitle">Transformações que falam por si só</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Portfolio -->
+    <section class="portfolio">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Casos de Sucesso</h2>
+                <p class="section-subtitle">Veja alguns dos resultados que conquistamos para nossos pacientes</p>
+            </div>
+            <div class="portfolio-filters">
+                <button class="filter-btn active" data-filter="all">Todos</button>
+                <button class="filter-btn" data-filter="estetica">Estética</button>
+                <button class="filter-btn" data-filter="ortodontia">Ortodontia</button>
+                <button class="filter-btn" data-filter="implantes">Implantes</button>
+                <button class="filter-btn" data-filter="restauracao">Restauração</button>
+            </div>
+            <div class="portfolio-grid">
+                <div class="portfolio-item" data-category="estetica">
+                    <div class="portfolio-image">
+                        <img src="https://images.unsplash.com/photo-1606811841689-23dfddceeee3?w=400&h=300&fit=crop" alt="Clareamento Dental">
+                        <div class="portfolio-overlay">
+                            <h3>Clareamento Dental</h3>
+                            <p>Transformação completa do sorriso</p>
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="ortodontia">
+                    <div class="portfolio-image">
+                        <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=400&h=300&fit=crop" alt="Aparelho Ortodôntico">
+                        <div class="portfolio-overlay">
+                            <h3>Tratamento Ortodôntico</h3>
+                            <p>Alinhamento perfeito dos dentes</p>
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="implantes">
+                    <div class="portfolio-image">
+                        <img src="https://images.unsplash.com/photo-1606811971618-4486d14f3f99?w=400&h=300&fit=crop" alt="Implante Dental">
+                        <div class="portfolio-overlay">
+                            <h3>Implante Dental</h3>
+                            <p>Recuperação da função mastigatória</p>
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="estetica">
+                    <div class="portfolio-image">
+                        <img src="https://images.unsplash.com/photo-1609840114035-3c981b782dfe?w=400&h=300&fit=crop" alt="Facetas">
+                        <div class="portfolio-overlay">
+                            <h3>Facetas de Porcelana</h3>
+                            <p>Harmonização do sorriso</p>
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="restauracao">
+                    <div class="portfolio-image">
+                        <img src="https://images.unsplash.com/photo-1606811841689-23dfddceeee3?w=400&h=300&fit=crop" alt="Restauração">
+                        <div class="portfolio-overlay">
+                            <h3>Restauração Estética</h3>
+                            <p>Recuperação da forma e função</p>
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="ortodontia">
+                    <div class="portfolio-image">
+                        <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=400&h=300&fit=crop" alt="Aparelho Invisível">
+                        <div class="portfolio-overlay">
+                            <h3>Aparelho Invisível</h3>
+                            <p>Tratamento discreto e eficaz</p>
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="estetica">
+                    <div class="portfolio-image">
+                        <img src="https://images.unsplash.com/photo-1606811841689-23dfddceeee3?w=400&h=300&fit=crop" alt="Harmonização Orofacial">
+                        <div class="portfolio-overlay">
+                            <h3>Harmonização Orofacial</h3>
+                            <p>Harmonização completa do rosto</p>
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="implantes">
+                    <div class="portfolio-image">
+                        <img src="https://images.unsplash.com/photo-1606811971618-4486d14f3f99?w=400&h=300&fit=crop" alt="Prótese Protocolo">
+                        <div class="portfolio-overlay">
+                            <h3>Prótese Protocolo</h3>
+                            <p>Reabilitação completa da arcada</p>
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="restauracao">
+                    <div class="portfolio-image">
+                        <img src="https://images.unsplash.com/photo-1606811841689-23dfddceeee3?w=400&h=300&fit=crop" alt="Reabilitação Oral">
+                        <div class="portfolio-overlay">
+                            <h3>Reabilitação Oral</h3>
+                            <p>Recuperação completa da função</p>
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Depoimentos -->
+    <section class="depoimentos">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">O que nossos pacientes dizem</h2>
+                <p class="section-subtitle">Depoimentos reais de quem confia na Clinic Dental</p>
+            </div>
+            <div class="depoimentos-grid">
+                <div class="depoimento-card">
+                    <div class="depoimento-content">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>"Excelente atendimento! A equipe é muito profissional e o resultado do meu tratamento superou todas as expectativas. Recomendo de olhos fechados!"</p>
+                    </div>
+                    <div class="depoimento-author">
+                        <div class="author-photo">
+                            <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?w=60&h=60&fit=crop&crop=face" alt="Maria Silva">
+                        </div>
+                        <div class="author-info">
+                            <h4>Maria Silva</h4>
+                            <span>Clareamento Dental</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="depoimento-card">
+                    <div class="depoimento-content">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>"Fiz meu tratamento ortodôntico na Clinic Dental e estou muito satisfeita. A equipe é atenciosa e o resultado ficou perfeito!"</p>
+                    </div>
+                    <div class="depoimento-author">
+                        <div class="author-photo">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=60&h=60&fit=crop&crop=face" alt="João Santos">
+                        </div>
+                        <div class="author-info">
+                            <h4>João Santos</h4>
+                            <span>Ortodontia</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="depoimento-card">
+                    <div class="depoimento-content">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>"Implante realizado com perfeição! A tecnologia utilizada e o cuidado da equipe me deixaram muito tranquila durante todo o processo."</p>
+                    </div>
+                    <div class="depoimento-author">
+                        <div class="author-photo">
+                            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=60&h=60&fit=crop&crop=face" alt="Ana Costa">
+                        </div>
+                        <div class="author-info">
+                            <h4>Ana Costa</h4>
+                            <span>Implante Dental</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Estatísticas -->
+    <section class="estatisticas">
+        <div class="container">
+            <div class="estatisticas-grid">
+                <div class="estatistica-item">
+                    <div class="estatistica-number">5000+</div>
+                    <div class="estatistica-label">Pacientes Atendidos</div>
+                </div>
+                <div class="estatistica-item">
+                    <div class="estatistica-number">98%</div>
+                    <div class="estatistica-label">Satisfação</div>
+                </div>
+                <div class="estatistica-item">
+                    <div class="estatistica-number">15+</div>
+                    <div class="estatistica-label">Anos de Experiência</div>
+                </div>
+                <div class="estatistica-item">
+                    <div class="estatistica-number">1000+</div>
+                    <div class="estatistica-label">Tratamentos Realizados</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção CTA -->
+    <section class="cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Quer ter o mesmo resultado?</h2>
+                <p>Agende sua consulta e descubra como podemos transformar seu sorriso</p>
+                <div class="cta-buttons">
+                    <a href="contato.html" class="btn btn-primary">Agendar Consulta</a>
+                    <a href="servicos.html" class="btn btn-secondary">Conhecer Serviços</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Clinic Dental</h3>
+                    <p>Seu sorriso é nossa prioridade. Cuidamos da sua saúde bucal com excelência e carinho há mais de 15 anos.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Serviços</h4>
+                    <ul>
+                        <li><a href="servicos.html">Clínica Geral</a></li>
+                        <li><a href="servicos.html">Estética Dental</a></li>
+                        <li><a href="servicos.html">Ortodontia</a></li>
+                        <li><a href="servicos.html">Implantes</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Links Úteis</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="historia.html">Nossa História</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="contato.html">Contato</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contato</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> Rua das Flores, 123 - Centro</p>
+                    <p><i class="fas fa-phone"></i> (11) 99999-9999</p>
+                    <p><i class="fas fa-envelope"></i> contato@clinicdental.com.br</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Clinic Dental. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
